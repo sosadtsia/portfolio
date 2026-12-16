@@ -18,20 +18,19 @@ DevOps developer applying SRE principles to deliver reliable, scalable systems. 
 
 **Skillsoft** | 09/2019 - Present
 
-- Automated AWS EC2 AMI lifecycle cleanup using Python and the AWS SDK on a weekly GitHub Actions schedule, enforcing a 12-month retention policy across multiple accounts and regions to save $3,000/month ($36K/year) in EC2 service costs.
-- Architected a decoupled Terraform service deployment workflow using GitHub Actions and AWS CodeBuild runners to standardize standalone infrastructure (e.g., AWS DevOps agent) with minimal cross-service dependencies.
+- Achitected an independent Terraform service deployment workflow using GitHub Actions and AWS CodeBuild runners standardize standalone infrastructure (e.g., AWS DevOps agent) with minimal cross-service dependencies.
+- Architected and deployed a new admin pipeline across multiple AWS regions to setup Github Actions runners for independet service delivery.
+- Built a custom CodeBuild image with Chainguard to use by GitHub Actions runners, removing per-job tool installs so builds start from a maintained image.
+- Moved infrastructure and platform deployments onto AWS APIs, using Terraform for infrastructure and Systems Manager for platform delivery.
+- Built a us-west-2 disaster-recovery environment from the existing production definition so the region can be rebuilt from master.
+- Automated AMI images and related snapshots cleanup using Python and the AWS SDK on a weekly GitHub Actions schedule, enforcing a 12-month retention policy across multiple accounts and regions to save $3,000/month ($36K/year) in EC2 service costs.
 - Automated pull request creation for dependency updates across GitHub repositories using Terraform, GitHub Actions and Renovate. Integrated Jira to auto-create issues assigned to code owners, improving visibility and accountability in the development workflow.
 - Automated monitoring of detached EBS volumes using AWS Lambda, Python, sending email alerts via AWS SES to proactively notify stakeholders and support cloud cost optimization.
 - Created GitHub Actions for workflow monitoring with OpsGenie alerting, including tailored on-call schedules to route incidents based on team members geographic locations, ensuring effective off-hours coverage.
 - Reduced security vulnerabilities by 35% by automating CIS checks with Ansible and kube-bench.
-- Deployed infrastructure as code with Terraform AWS, ensuring 100% adherence to security best practices.
-- Executed automated container image synchronization from Docker Hub to a private registry using AWS CodeBuild and Dregsy, reducing reliance on public pulls and mitigating rate-limit issues by 90%. Reduced deployment times by 35% through process improvement and automation.
+- Automated container image synchronization from Docker Hub to a private registry using AWS CodeBuild and Dregsy, reducing reliance on public pulls and mitigating rate-limit issues by 90%. Reduced deployment times by 35% through process improvement and automation.
 - Automated backup processes using AWS Backup and Terraform, cutting data recovery time by 50% compared to the previous self-hosted solution.
-- Optimized cloud infrastructure, saving the organization $20,000 annually through efficient resource allocation.
 - Improved deployment reliability and speed by automating releases with GitHub Actions and Packages, reducing manual steps by 85% and boosting release throughput by 50%.
-- Enhanced pipeline security by integrating GitLeaks, Prisma Cloud, and Trivy, enabling early detection of secrets, vulnerabilities, and misconfigurations.
-- Built cost dashboards using AWS Cost Explorer APIs to track usage trends and budget limits.
-- Developed Terraform modules for AWS, reducing environment provisioning from 3 days to 30 minutes and ensuring infrastructure consistency.
 
 ### Lead Backup Engineer Analyst
 
